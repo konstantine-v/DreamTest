@@ -1,0 +1,7 @@
+.vscode
+.cursor
+.cursorignore
+
+*build
+_build
+_opam
